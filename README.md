@@ -1,4 +1,4 @@
-# Hi, I'm Linh 👋
+# Hi, I'm Linh 🎀
 
 Product Manager in Kraków, Poland. I lead projects end to end, from the problem and the spec to the AI prototypes and the results after launch, and I run an IT outsourcing company building software for European clients.
 
