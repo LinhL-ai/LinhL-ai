@@ -6,14 +6,14 @@ Product Manager in Kraków, Poland. I lead projects end to end, from the problem
 
 ## What I work on
 
-At Tagvenue, a venue hire marketplace operating in six countries, I lead AI content projects across our SEO, AEO and marketplace work, covering up to 100,000 product pages. The code is private, but here is what the work delivers:
+At our venue hire marketplace, I worked on AI content projects across SEO/AEO and marketplace functions, covering tens of thousands product pages. The code is private, but here is what the work delivers:
 
 - **AI-written content**: every listing gets structured venue and room descriptions and summaries written by AI.
-- **Quality scoring to our own standards**: AI scores profiles, descriptions and photo galleries against in-house rubrics, and those scores set the Operations team's priorities, plans and KPIs.
+- **Quality scoring to our own standards**: AI scores inventory, descriptions and photo galleries against in-house rubrics, and those scores set the Operations team's priorities, plans and KPIs.
 - **Visual processing at scale**: AI sorts and labels venue photos, writes alt text, and picks the best thumbnail and gallery order for each space.
-- **FAQs from real enquiries**: venue and room pages answer the questions Clients actually ask, built from hundreds of thousands of real enquiries and refreshed every month.
-- **Trust and data quality**: LLM scam detection stops over 90% of scam attempts, and venue attribute coverage went from 50% to 80% with over 80% precision.
-- **Experiments**: 13 A/B and engagement tests run end to end on my projects, scaling what worked and dropping what did not move the numbers.
+- **FAQs from real enquiries**: venue and room pages answer the questions many clients actually ask, built from hundreds of thousands of data points and refreshed every month.
+- **Trust and data quality**: LLM scam detection stops scam attempts.
+- **Experiments**: 10+ A/B and engagement tests this year.
 
 ## Toolbox
 
